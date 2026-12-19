@@ -6,7 +6,7 @@ Este repositorio **no contiene los modelos** (pesan unos 44 GB). Contiene el kit
 
 ## Uso rápido
 
-1. Descarga este repositorio (botón verde **Code > Download ZIP**, o la Release) y descomprímelo **en la raíz de un pendrive exFAT** (ver más abajo cómo prepararlo).
+1. Descarga este repositorio (botón verde **Code > Download ZIP**, o la Release) y copia **el contenido** de la carpeta (no la carpeta en sí) a la **raíz de un pendrive exFAT**, de modo que `MENU.bat` quede en `E:\MENU.bat` (ver más abajo cómo prepararlo). El zip de la Release ya viene sin carpeta contenedora.
 2. Doble clic en `DESCARGAR_TODO.bat`. Baja KoboldCpp y los 5 modelos (unos 44 GB) y comprueba los hashes. Solo hace falta internet este paso.
 3. Doble clic en `COMPROBAR_PC.bat`: te dice qué gráfica y RAM tiene el PC y qué modelo conviene.
 4. Doble clic en `MENU.bat` y elige el modelo. La primera carga puede tardar varios minutos desde un pendrive.
